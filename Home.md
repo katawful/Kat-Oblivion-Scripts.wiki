@@ -14,5 +14,5 @@ GitHub script: [link](https://github.com/katawful/Kat-Oblivion-Scripts/blob/mast
 A work in progress resource that will allow you to create a fully featured alchemy station with inventory control and alchemy based on what you have.
 
 Wiki: [link](https://github.com/katawful/Kat-Oblivion-Scripts/wiki/Inventory-Based-Alchemy)   
-Nexus: *coming when its in a better state*   
+Nexus: [link](https://www.nexusmods.com/oblivion/mods/49831)   
 GitHub scripts: [link](https://github.com/katawful/Kat-Oblivion-Scripts/tree/master/Inventory-Alchemy)
