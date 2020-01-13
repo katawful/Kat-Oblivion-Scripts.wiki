@@ -1,0 +1,6 @@
+## Inventory Based Alchemy (IBA)
+This section describes the details of this resource and how to implement it into your own mod.
+
+### How this mod works
+This is a series of scripts. There is the main script ([IBAAlchemyMenu.obl](https://github.com/katawful/Kat-Oblivion-Scripts/blob/master/Inventory-Alchemy/IBAAlchemyMenu.obl)) that controls inventory management. It features a basic menu that can be attached to an activator of your choice, which when activated brings up the menu with your options (currently Deposit, Retrieve, View, and Done). The first 2 choices start the two respective quest scripts which run during GameMode. They are quest scripts for the global runtime factor (global scripts don't exist in Oblivion).
+There are currently two quest scripts, [IBARetrieveAllScript.obl](https://github.com/katawful/Kat-Oblivion-Scripts/blob/master/Inventory-Alchemy/IBARetrieveAllScript.obl) and [IBADepositAllInvRef.obl](https://github.com/katawful/Kat-Oblivion-Scripts/blob/master/Inventory-Alchemy/IBADepositAllInvRef.obl). 
