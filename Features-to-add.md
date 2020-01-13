@@ -1,0 +1,6 @@
+This is a list of stuff I wish to add, if you have any suggestions please let me know. Rating is my impression of level of difficulty
+* effect based deposit and retrieve (is there an OBSE function for this?) [7/10]
+* integrated station menu so you can cook and mess with inventory from one place (maybe as some magic shit?) [3/10]
+* pull alchemy apparatus from you storage to use, base it on highest available (so you don't have to manage that) [3/10]
+* button controls so you don't need a menu, should be simple enough. would want it to be integrated so i can't use my DynamicLevelAlchemyStation entirely [2/10]
+* full documentation for implementing into a mod, possibly a video [9/10]
