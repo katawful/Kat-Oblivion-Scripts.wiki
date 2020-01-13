@@ -1,4 +1,5 @@
-This is a list of stuff I wish to add, if you have any suggestions please let me know. Rating is my impression of level of difficulty
+This is a list of stuff I wish to add for all my scripts, if you have any suggestions please let me know. Rating is my impression of level of difficulty
+### Inventory Based Alchemy
 * effect based deposit and retrieve (is there an OBSE function for this?) [7/10]
 * integrated station menu so you can cook and mess with inventory from one place (maybe as some magic shit?) [3/10]
 * pull alchemy apparatus from you storage to use, base it on highest available (so you don't have to manage that) [3/10]
