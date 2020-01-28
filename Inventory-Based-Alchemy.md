@@ -12,7 +12,7 @@ This quest script walks through the Player inventory, creates [inventory referen
 
 
 ### [IBARetrieveAllScript.obl](https://github.com/katawful/Kat-Oblivion-Scripts/blob/master/Inventory-Alchemy/IBARetrieveAllScript.obl)
-This quest script is comparatively simpler than the previous one. Since we are not retrieving specific items from ContainerREF we can simply use `ContainerREF.RemoveAllItems PlayerREF` and retrieve all of our items including the appropriate states of each.
+This script, while ideally smaller, still needed a check for stolen items. This was causing issues where this script wasn't firing exactly right and just putting the items together by status. Otherwise this script is identical to the one on top but moves items from the container to the player character instead.
 
 
 
