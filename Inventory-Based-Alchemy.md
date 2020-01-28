@@ -1,9 +1,18 @@
 ## Inventory Based Alchemy (IBA)
 This section describes the details of this resource and how to implement it into your own mod.
 
+### Script numbering   
+For clarity and ease of use, I have named all scripts as so: `IBA00#*.obl`. `IBA` is so you know where this script has come from, `*.obl` is simply the rest of the script after the number. The numbers are there to create categories:
+* `000` are game level scripts such as [IBAQuestScript.obl](https://github.com/katawful/Kat-Oblivion-Scripts/blob/master/Inventory-Alchemy/IBAQuestScript.obl).
+* `001` are for item scripts for vanilla ingredients (such as an apple). This way you don't add anymore than you need. 
+* `002` are for item scripts with effects used in game but not on ingredients (such as Disintegrate Armor).
+* `003` are for item scripts with effects not used by vanilla magic or ingredients in any way (such as Summon Mythic Dawn Armor)   
+
+I have also used this method for `001-003` for their respective items. 
+
 ### How this mod works
 This is a series of scripts that call back to each other. The main quest script, [IBAQuestScript.obl](https://github.com/katawful/Kat-Oblivion-Scripts/blob/master/Inventory-Alchemy/IBAQuestScript.obl), controls all of the main variables, sets up the other scripts and resets features after use. I have tried limiting its use as much as possible so that it isn't running all of the time, although the quest runs at startup.   
-Two of the scripts are quest scripts for ease of use, [IBARetrieveAll.obl](https://github.com/katawful/Kat-Oblivion-Scripts/blob/master/Inventory-Alchemy/IBARetrieveAll.obl) and [IBADepositAll.obl](https://github.com/katawful/Kat-Oblivion-Scripts/blob/master/Inventory-Alchemy/IBADepositAll.obl). These quest scripts are only run when needed, so we maintain performance and since they run during GameMode and not another block. Luckily we are able to run both scripts with a `fQuestDelayTime of 0.01`, essentially letting them run as fast as possible.
+Two of the scripts are quest scripts for ease of use, [IBARetrieveAll.obl](https://github.com/katawful/Kat-Oblivion-Scripts/blob/master/Inventory-Alchemy/IBARetrieveAll.obl) and [IBADepositAll.obl](https://github.com/katawful/Kat-Oblivion-Scripts/blob/master/Inventory-Alchemy/IBADepositAll.obl). These quest scripts are only run when needed, so we maintain performance and since they run during GameMode and not another block. Luckily we are able to run both scripts with a `let fQuestDelayTime := 0.01`, essentially letting them run as fast as possible.
 
 ### [IBAQuestScript.obl](https://github.com/katawful/Kat-Oblivion-Scripts/blob/master/Inventory-Alchemy/IBAQuestScript.obl)   
 This script is fairly straight forward. It controls when the various scripts can function via flags. These flags are set within their respective scripts or in this script. It also resets the container menu for the [IBARetrieveByEffect.obl](https://github.com/katawful/Kat-Oblivion-Scripts/blob/master/Inventory-Alchemy/IBARetrieveByEffect.obl) script. This script is attached to the IBAGlobalQuest quest.
