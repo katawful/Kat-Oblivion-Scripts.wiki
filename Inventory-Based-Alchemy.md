@@ -1,5 +1,5 @@
 ## Inventory Based Alchemy (IBA)
-This section describes the details of this resource and how to implement it into your own mod.
+This section describes the details of this resource.
 
 ### Script numbering   
 For clarity and ease of use, I have named all scripts as so: `IBA00#*.obl`. `IBA` is so you know where this script has come from, `*.obl` is simply the rest of the script after the number. The numbers are there to create categories:
