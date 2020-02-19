@@ -7,7 +7,7 @@ This wiki will contain all the necessary information needed implement the script
 A simple script that gives you a full alchemy station with apparatus depending on your alchemy level.
 
 Nexus: [link](https://www.nexusmods.com/oblivion/mods/49821)   
-GitHub script: [link](https://github.com/katawful/Kat-Oblivion-Scripts/blob/master/Alchemy/DynamicLevelAlchemyStation.obl)
+GitHub: [link](https://github.com/katawful/Kat-Oblivion-Scripts/blob/master/Alchemy/DynamicLevelAlchemyStation.obl)
 
 
 ### Inventory Based Alchemy resource
@@ -15,4 +15,12 @@ A work in progress resource that will allow you to create a fully featured alche
 
 Wiki: [link](https://github.com/katawful/Kat-Oblivion-Scripts/wiki/Inventory-Based-Alchemy)   
 Nexus: [link](https://www.nexusmods.com/oblivion/mods/49831)   
-GitHub scripts: [link](https://github.com/katawful/Kat-Oblivion-Scripts/tree/master/Inventory-Alchemy)
+GitHub: [link](https://github.com/katawful/Kat-Oblivion-Scripts/tree/master/Inventory-Alchemy)
+
+
+### Ingredient Effect Preview (OBSE script version)   
+A permanently in beta mod that adds a menu that shows the magic effects of an ingredient before picking up or harvesting. In beta permanently due to performance concerns but supports [currently false] all UIs.
+
+Wiki:   
+Nexus: [link](https://www.nexusmods.com/oblivion/mods/49901)   
+GitHub: [link](https://github.com/katawful/Kat-Oblivion-Scripts/tree/master/Item-Preview/)
