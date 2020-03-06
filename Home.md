@@ -19,7 +19,7 @@ GitHub: [link](https://github.com/katawful/Kat-Oblivion-Scripts/tree/master/Inve
 
 
 ### Ingredient Effect Preview (OBSE script version)   
-A permanently in beta mod that adds a menu that shows the magic effects of an ingredient before picking up or harvesting. In beta permanently due to performance concerns but supports [currently false] all UIs.
+A permanently in beta mod that adds a menu that shows the magic effects of an ingredient before picking up or harvesting. In beta permanently due to performance concerns but supports all UIs.
 
 Wiki: _not sure if I will add a wiki or not_   
 Nexus: [link](https://www.nexusmods.com/oblivion/mods/49901)   
